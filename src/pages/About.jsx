@@ -304,7 +304,7 @@ function About() {
             <div style={styles.goldLine}></div>
 
             <p style={styles.bodyText}>
-              We created Stepora to make skincare simple, safe, and effective for everyday use. No over-complicated steps, no confusing ingredients.
+              We i created Stepora to make skincare simple, safe, and effective for everyday use. No over-complicated steps, no confusing ingredients.
             </p>
 
             <p style={styles.storyHighlightBlock}>
